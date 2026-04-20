@@ -1,0 +1,16 @@
+{
+  "name": "ttl-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmark Appwrite TablesDB TTL cache vs no cache",
+  "type": "module",
+  "scripts": {
+    "setup": "node setup.js",
+    "bench": "node bench.js",
+    "purge": "node purge.js"
+  },
+  "packageManager": "pnpm@10.32.1",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-appwrite": "^24.0.0"
+  }
+}
